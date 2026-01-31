@@ -1,0 +1,9 @@
+# Build artifacts
+/target/
+
+# Encryption key - NEVER commit this!
+# Each installation generates its own unique key
+encryption_key.bin
+
+# Local config
+.config/
